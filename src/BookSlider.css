@@ -1,0 +1,62 @@
+.book-slider {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.book-card {
+  background-color: #ffffff;
+  width: 200px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.book-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.book-card h3 {
+  margin: 10px 0 5px;
+  color: #d86ba5;
+  font-size: 1.1rem;
+}
+
+.book-card .author,
+.book-card .genre {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 4px;
+}
+
+.book-card .rating {
+  margin-top: 8px;
+  color: #f5a623; /* Gold star color */
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.book-card .review {
+  margin-top: 5px;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.3;
+}
